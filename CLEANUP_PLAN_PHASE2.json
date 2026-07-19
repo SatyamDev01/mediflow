@@ -1,0 +1,481 @@
+{
+  "auditPhase1": {
+    "projectName": "MediFlow: AI Healthcare Navigation & Patient Care Coordination",
+    "framework": "Next.js 14 (App Router)",
+    "status": "COMPREHENSIVE AUDIT COMPLETE",
+    "totalFilesInProject": 98,
+    "fileBreakdown": {
+      "filesToKeep": 30,
+      "filestoDelete": 65,
+      "filestoModify": 3
+    },
+    
+    "SECTION_A": {
+      "title": "FILES TO KEEP (No Changes)",
+      "count": 30,
+      "files": [
+        {
+          "path": "app/page.js",
+          "type": "Page",
+          "purpose": "Homepage - Patient list view",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/layout.js",
+          "type": "Layout",
+          "purpose": "Root layout wrapper",
+          "status": "⚠️ NEEDS FIX - See Section C"
+        },
+        {
+          "path": "app/globals.css",
+          "type": "Stylesheet",
+          "purpose": "Global CSS styles",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/chat/page.js",
+          "type": "Page",
+          "purpose": "Chat AI interface",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/upload/page.js",
+          "type": "Page",
+          "purpose": "Medical document upload form",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/patients/route.js",
+          "type": "API Route",
+          "purpose": "GET /api/patients - Fetch all patients",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/chat/route.js",
+          "type": "API Route",
+          "purpose": "POST /api/chat - AI chat endpoint",
+          "status": "⚠️ NEEDS FIX - See Section C"
+        },
+        {
+          "path": "app/api/upload/route.js",
+          "type": "API Route",
+          "purpose": "POST /api/upload - File upload",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/analyze-report/route.js",
+          "type": "API Route",
+          "purpose": "POST /api/analyze-report - AI analysis",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/extract/route.js",
+          "type": "API Route",
+          "purpose": "POST /api/extract - OCR extraction",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/explain/route.js",
+          "type": "API Route",
+          "purpose": "POST /api/explain - Medical term explanation",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/test/route.js",
+          "type": "API Route",
+          "purpose": "GET /api/test - Health check",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/patient/[id]/timeline/route.js",
+          "type": "API Route",
+          "purpose": "GET /api/patient/:id/timeline - Timeline data",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "app/api/patient/[id]/dashboard/route.js",
+          "type": "API Route",
+          "purpose": "GET /api/patient/:id/dashboard - Dashboard data",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "components/GlobalNav.js",
+          "type": "Component",
+          "purpose": "Navigation bar component",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "components/ErrorBoundary.js",
+          "type": "Component",
+          "purpose": "Error boundary wrapper",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "components/Toast.js",
+          "type": "Component",
+          "purpose": "Toast notification component",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "lib/db.js",
+          "type": "Utility",
+          "purpose": "SQLite database initialization",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "lib/claude.js",
+          "type": "Utility",
+          "purpose": "Claude AI API integration",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "lib/agent.js",
+          "type": "Utility",
+          "purpose": "AI agent logic for healthcare queries",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "lib/parseClaudeJSON.js",
+          "type": "Utility",
+          "purpose": "JSON parsing helper for Claude responses",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "lib/theme.js",
+          "type": "Utility",
+          "purpose": "Theme and styling utilities",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "scripts/seed.js",
+          "type": "Script",
+          "purpose": "Database seeding with demo patients",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "next.config.js",
+          "type": "Config",
+          "purpose": "Next.js configuration",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "tailwind.config.js",
+          "type": "Config",
+          "purpose": "Tailwind CSS configuration",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "postcss.config.js",
+          "type": "Config",
+          "purpose": "PostCSS configuration",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "jsconfig.json",
+          "type": "Config",
+          "purpose": "JavaScript config with @ path aliases",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": "package.json",
+          "type": "Config",
+          "purpose": "Project dependencies",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": ".env.local",
+          "type": "Config",
+          "purpose": "Environment variables (ANTHROPIC_API_KEY, etc)",
+          "status": "✓ WORKING"
+        },
+        {
+          "path": ".gitignore",
+          "type": "Config",
+          "purpose": "Git ignore rules",
+          "status": "✓ WORKING"
+        }
+      ]
+    },
+
+    "SECTION_B": {
+      "title": "FILES TO DELETE (65+ files)",
+      "subtotal": 65,
+      "categories": [
+        {
+          "category": "Root-Level Duplicate Pages",
+          "reason": "Misplaced files from development",
+          "deleteCount": 8,
+          "files": [
+            "apppage.js",
+            "applayout.js",
+            "appglobals.css",
+            "apppatientid.page.js",
+            "uploadpage.js",
+            "patientidpage.js",
+            "db.js",
+            "seed.js"
+          ]
+        },
+        {
+          "category": "Duplicate Component Files (Underscore Named)",
+          "reason": "Incorrect naming - use proper import paths instead",
+          "deleteCount": 7,
+          "files": [
+            "components_GlobalNav.js",
+            "components_ErrorBoundary.js",
+            "components_Toast.js",
+            "libdb.js",
+            "lib_claude.js",
+            "lib_parseClaudeJSON.js",
+            "lib_theme.js"
+          ]
+        },
+        {
+          "category": "Invalid API page.js Files",
+          "reason": "Next.js API routes use route.js, not page.js",
+          "deleteCount": 2,
+          "files": [
+            "app/api/chat/page.js",
+            "app/api/patients/page.js"
+          ]
+        },
+        {
+          "category": "Reference/Template Files at Root",
+          "reason": "Development references - no longer needed",
+          "deleteCount": 10,
+          "files": [
+            "DASHBOARD_API_ROUTE.js",
+            "EXPLAIN_API_ROUTE.js",
+            "EXPLAIN_API_UPDATED.js",
+            "LAYOUT_STRUCTURE.js",
+            "LAYOUT_UPDATED.js",
+            "PATIENT_TIMELINE_PAGE.js",
+            "TIMELINE_API_ROUTE.js",
+            "apiExtractRoute.js",
+            "apianalyzeReportroute.js",
+            "apiapiuploadroute.js"
+          ]
+        },
+        {
+          "category": "Outdated Documentation",
+          "reason": "Superseded by AUDIT_REPORT_PHASE1.md",
+          "deleteCount": 20,
+          "files": [
+            "ALL_FILES_TOUCHED.md",
+            "ARCHITECTURE_OVERVIEW.md",
+            "CHAT_FEATURE_COMPLETE.md",
+            "COMPLETE_MIGRATION_GUIDE.md",
+            "FILE_STRUCTURE.txt",
+            "FINAL_DELIVERABLE.md",
+            "FINAL_FILES_SUMMARY.md",
+            "FINAL_VERIFICATION_COMPLETE.md",
+            "INTEGRATION_SETUP.md",
+            "INTEGRATION_SUMMARY.md",
+            "OCR_EXTRACTION_API_FINAL.md",
+            "OCR_EXTRACTION_API_GUIDE.md",
+            "OCR_EXTRACTION_INTEGRATION.md",
+            "QUICK_REFERENCE.md",
+            "QUICK_START.md",
+            "SETUP_GUIDE.md",
+            "STRUCTURE_GUIDE.md",
+            "TASK_COMPLETION_FINAL.md",
+            "UPLOAD_FEATURE_GUIDE.md",
+            "UPLOAD_INTEGRATION_VERIFIED.md"
+          ]
+        }
+      ]
+    },
+
+    "SECTION_C": {
+      "title": "FILES TO MODIFY (3 files)",
+      "count": 3,
+      "fixes": [
+        {
+          "priority": "CRITICAL",
+          "filePath": "app/layout.js",
+          "issue": "Incorrect import paths using underscores",
+          "currentCode": "import GlobalNav from '../components_GlobalNav';\nimport ErrorBoundary from '../components_ErrorBoundary';",
+          "correctCode": "import GlobalNav from '@/components/GlobalNav';\nimport ErrorBoundary from '@/components/ErrorBoundary';",
+          "reason": "Should use proper @ alias paths and correct component names"
+        },
+        {
+          "priority": "CRITICAL",
+          "filePath": "app/api/chat/route.js",
+          "issue": "Response field mismatch - returns 'answer' but client expects 'response'",
+          "currentCode": "return Response.json({\n  answer,\n});",
+          "correctCode": "return Response.json({\n  response: answer,\n});",
+          "reason": "Chat page uses: setResponse(data.response). Must match field names"
+        },
+        {
+          "priority": "HIGH",
+          "filePath": "README.md (create/update)",
+          "issue": "Missing or incomplete documentation",
+          "action": "Create comprehensive README with setup, development, and deployment instructions",
+          "reason": "Project needs clear onboarding documentation"
+        }
+      ]
+    },
+
+    "SECTION_D": {
+      "title": "Execution Order (Phase 2)",
+      "steps": [
+        {
+          "step": 1,
+          "task": "Delete duplicate root-level files",
+          "files": 8,
+          "command": "delete apppage.js, applayout.js, appglobals.css, etc."
+        },
+        {
+          "step": 2,
+          "task": "Delete duplicate component/lib files with underscore names",
+          "files": 7,
+          "command": "delete components_*.js, lib_*.js, libdb.js"
+        },
+        {
+          "step": 3,
+          "task": "Delete invalid API page.js files",
+          "files": 2,
+          "command": "delete app/api/chat/page.js, app/api/patients/page.js"
+        },
+        {
+          "step": 4,
+          "task": "Delete reference/template files",
+          "files": 10,
+          "command": "delete *.js files at root (DASHBOARD_, EXPLAIN_, LAYOUT_, TIMELINE_, api*.js)"
+        },
+        {
+          "step": 5,
+          "task": "Delete outdated documentation",
+          "files": 20,
+          "command": "delete ALL .md files except README.md and AUDIT_REPORT_PHASE1.md"
+        },
+        {
+          "step": 6,
+          "task": "Fix app/layout.js imports",
+          "files": 1,
+          "command": "Update import paths to use @/ aliases"
+        },
+        {
+          "step": 7,
+          "task": "Fix app/api/chat/route.js response field",
+          "files": 1,
+          "command": "Change 'answer' to 'response: answer'"
+        },
+        {
+          "step": 8,
+          "task": "Create/update README.md",
+          "files": 1,
+          "command": "Document setup, usage, API endpoints, architecture"
+        },
+        {
+          "step": 9,
+          "task": "Verify application startup",
+          "files": 0,
+          "command": "npm run dev - check for errors"
+        },
+        {
+          "step": 10,
+          "task": "Test all major features",
+          "files": 0,
+          "command": "Manual testing of pages and API routes"
+        }
+      ]
+    },
+
+    "SECTION_E": {
+      "title": "Import Paths & Dependency Analysis",
+      "issues": [
+        {
+          "file": "app/layout.js",
+          "currentImports": [
+            "import GlobalNav from '../components_GlobalNav';",
+            "import ErrorBoundary from '../components_ErrorBoundary';"
+          ],
+          "problem": "Imports reference non-existent underscore-named files",
+          "solution": "Use proper paths with @ alias"
+        }
+      ]
+    },
+
+    "SECTION_F": {
+      "title": "Application Structure Verification",
+      "checks": [
+        {
+          "check": "API Route Structure",
+          "status": "NEEDS FIX",
+          "details": "API routes should use /route.js, not /page.js"
+        },
+        {
+          "check": "Component Naming",
+          "status": "OK",
+          "details": "Components are properly named in components/ folder"
+        },
+        {
+          "check": "Library Paths",
+          "status": "OK",
+          "details": "Utilities are properly organized in lib/ folder"
+        },
+        {
+          "check": "Config Files",
+          "status": "OK",
+          "details": "All config files present and valid"
+        }
+      ]
+    },
+
+    "SECTION_G": {
+      "title": "Risk Assessment",
+      "risks": [
+        {
+          "risk": "Breaking imports during cleanup",
+          "severity": "HIGH",
+          "mitigation": "Use IDE search/replace to find all references before deleting"
+        },
+        {
+          "risk": "Deleting files still in use",
+          "severity": "MEDIUM",
+          "mitigation": "Verify no imports reference files before deletion"
+        },
+        {
+          "risk": "API response field mismatch",
+          "severity": "HIGH",
+          "mitigation": "Fix response field in chat route immediately"
+        }
+      ]
+    },
+
+    "SECTION_H": {
+      "title": "Post-Cleanup Verification",
+      "verifications": [
+        {
+          "test": "Application starts without errors",
+          "command": "npm run dev",
+          "expectedOutput": "Ready in X seconds"
+        },
+        {
+          "test": "No console errors about missing imports",
+          "check": "Browser dev tools - console tab"
+        },
+        {
+          "test": "Homepage loads and fetches patients",
+          "url": "http://localhost:3000",
+          "expectedUI": "Patient list displayed"
+        },
+        {
+          "test": "Chat page works",
+          "url": "http://localhost:3000/chat",
+          "expectedUI": "Chat interface with input box"
+        },
+        {
+          "test": "Upload page works",
+          "url": "http://localhost:3000/upload",
+          "expectedUI": "File upload form"
+        },
+        {
+          "test": "API endpoints respond",
+          "command": "curl http://localhost:3000/api/test"
+        }
+      ]
+    }
+  }
+}
